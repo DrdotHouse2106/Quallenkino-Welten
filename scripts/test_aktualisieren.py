@@ -286,5 +286,40 @@ class AbschnitteTest(unittest.TestCase):
         self.assertEqual(dok["welten"][0]["titel"][0]["abschnitt"], "Animation")
 
 
+class CommitTextTests(unittest.TestCase):
+    ALT = {"welten": [{"name": "Pixar", "titel": [{"tmdb": "1", "typ": "film", "name": "Toy Story"}, {"tmdb": "2", "typ": "film", "name": "Cars"}]},
+                      {"name": "Alien & Predator", "id": "alien-predator", "titel": [{"tmdb": "3", "typ": "film", "name": "Alien"}]}]}
+
+    def test_nennt_neue_und_entfernte_titel_je_welt(self):
+        neu = {"welten": [{"name": "Pixar", "titel": [{"tmdb": "1", "typ": "film", "name": "Toy Story"}, {"tmdb": "9", "typ": "film", "name": "Elio"}]},
+                          {"name": "Alien & Predator", "id": "alien-predator", "titel": [{"tmdb": "3", "typ": "film", "name": "Alien"}]},
+                          {"name": "Mittelerde", "titel": [{"tmdb": "120", "typ": "film", "name": "Die Gefährten"}]}]}
+        text = a.commit_text(self.ALT, neu)
+        self.assertEqual(text.splitlines()[0], "Welten aktualisiert: Pixar +1 −1, Mittelerde neu")
+        self.assertEqual(text.splitlines()[1], "", "Leerzeile zwischen Betreff und Text")
+        self.assertIn("Pixar + Elio", text)
+        self.assertIn("Pixar − Cars", text)
+        self.assertIn("Mittelerde: neue Welt mit 1 Titeln", text)
+        self.assertNotIn("Alien", text, "unveränderte Welten werden nicht genannt")
+
+    def test_ohne_titelaenderung_ein_allgemeiner_betreff(self):
+        neu = json.loads(json.dumps(self.ALT))
+        neu["welten"][0]["titel"][0]["abschnitt"] = "Filme"
+        self.assertEqual(a.commit_text(self.ALT, neu), "Welten aktualisiert (Abschnitte oder Angaben, keine neuen Titel)\n")
+
+    def test_umbenannte_welt_ist_keine_neue(self):
+        alt = {"welten": [{"name": "Harry Potter", "titel": [{"tmdb": "671", "typ": "film", "name": "Stein der Weisen"}]}]}
+        neu = {"welten": [{"name": "Wizarding World", "aliase": ["harry-potter"], "titel": alt["welten"][0]["titel"]}]}
+        self.assertEqual(a.commit_text(alt, neu), "Welten aktualisiert (Abschnitte oder Angaben, keine neuen Titel)\n")
+
+    def test_langer_betreff_wird_gekuerzt_und_lange_listen_auch(self):
+        neu = {"welten": [{"name": f"Eine ziemlich lange Welt Nummer {n}", "titel": []} for n in range(4)]
+               + [{"name": "Pixar", "titel": [{"tmdb": str(n), "typ": "film", "name": f"Film {n}"} for n in range(1, 15)]}]}
+        text = a.commit_text({"welten": self.ALT["welten"][:1]}, neu)
+        self.assertEqual(text.splitlines()[0], "Welten aktualisiert: Änderungen in 5 Welten")
+        self.assertIn("Pixar + Film 3, ", text)
+        self.assertTrue([z for z in text.splitlines() if z.startswith("Pixar +")][0].endswith("Film 12 …"))
+
+
 if __name__ == "__main__":
     unittest.main()

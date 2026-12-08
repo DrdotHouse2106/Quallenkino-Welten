@@ -14,6 +14,7 @@ Aufruf:
     TMDB_API_KEY=... python3 scripts/aktualisieren.py          # mit TMDB
     python3 scripts/aktualisieren.py --ohne-tmdb               # nur Regeln/Hand-Einträge übernehmen
     python3 scripts/aktualisieren.py --pruefen                 # nichts schreiben, Änderungen zeigen
+    python3 scripts/aktualisieren.py --commit-text DATEI       # zusätzlich: was sich geändert hat (für die Action)
 
 Daten: TMDB (https://www.themoviedb.org). Dieses Produkt nutzt die TMDB-API, ist aber nicht
 von TMDB unterstützt oder zertifiziert.
@@ -490,10 +491,41 @@ def erzeugen(regeln, alt_welten, tmdb=None, heute=None):
     return dokument, bericht
 
 
+def commit_text(alt, neu, hoechstens=10):
+    """Commit-Nachricht der Action: welche Welten und Titel dazugekommen oder weggefallen sind."""
+    alt_welten = {w.get("id") or welt_id(w.get("name")): w for w in alt.get("welten", [])}
+    kurz, lang = [], []
+    for welt in neu.get("welten", []):
+        kennungen = [welt.get("id") or welt_id(welt["name"])] + [welt_id(k) for k in welt.get("aliase", [])]
+        vorher = next((alt_welten.pop(k) for k in kennungen if k in alt_welten), None)
+        if vorher is None:
+            kurz.append(f"{welt['name']} neu")
+            lang.append(f"{welt['name']}: neue Welt mit {len(welt['titel'])} Titeln")
+            continue
+        alte, neue = ({schluessel(t): t for t in w["titel"]} for w in (vorher, welt))
+        plus = [t for k, t in neue.items() if k not in alte]
+        minus = [t for k, t in alte.items() if k not in neue]
+        if plus or minus:
+            kurz.append(welt["name"] + (f" +{len(plus)}" if plus else "") + (f" −{len(minus)}" if minus else ""))
+        for zeichen, titel in (("+", plus), ("−", minus)):
+            if titel:
+                namen = [t.get("name") or str(schluessel(t)[1]) for t in titel[:hoechstens]]
+                lang.append(f"{welt['name']} {zeichen} " + ", ".join(namen) + (" …" if len(titel) > hoechstens else ""))
+    for welt in alt_welten.values():
+        kurz.append(f"{welt.get('name')} entfernt")
+    if not kurz:
+        return "Welten aktualisiert (Abschnitte oder Angaben, keine neuen Titel)\n"
+    betreff = "Welten aktualisiert: " + ", ".join(kurz)
+    if len(betreff) > 72:
+        betreff = f"Welten aktualisiert: Änderungen in {len(kurz)} Welten"
+    return betreff + "\n" + ("\n" + "\n".join(lang) + "\n" if lang else "")
+
+
 def main():
     parser = argparse.ArgumentParser(description="Aktualisiert welten.json aus regeln.json und TMDB.")
     parser.add_argument("--ohne-tmdb", action="store_true", help="TMDB nicht abfragen, nur Regeln und Hand-Einträge übernehmen")
     parser.add_argument("--pruefen", action="store_true", help="nichts schreiben, nur Änderungen anzeigen")
+    parser.add_argument("--commit-text", metavar="DATEI", help="Commit-Nachricht (was sich geändert hat) in diese Datei schreiben")
     args = parser.parse_args()
 
     regeln = json.loads(REGELN.read_text(encoding="utf-8"))
@@ -516,6 +548,8 @@ def main():
         print(zeile)
 
     text = json.dumps(dokument, indent=1, ensure_ascii=False) + "\n"
+    if args.commit_text:
+        Path(args.commit_text).write_text(commit_text(alt, dokument), encoding="utf-8")
     if args.pruefen:
         print("Geändert." if not WELTEN.exists() or WELTEN.read_text(encoding="utf-8") != text else "Keine Änderung.")
         return 0
