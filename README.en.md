@@ -2,7 +2,7 @@
 
 [![Buy me a coffee](https://img.shields.io/badge/☕_Buy_me_a_coffee-PayPal-0070ba?style=for-the-badge&logo=paypal&logoColor=white)](https://paypal.me/DrdotHouse)
 
-Disney+-like "worlds" (Marvel, Star Wars, DC, Pixar, Disney, DreamWorks, Illumination, Wizarding World, Middle-earth, James Bond, Jurassic Park, Studio Ghibli) as a list for the Jellyfin plugin [Quallenkinoplugin für Jellyfin](https://github.com/DrdotHouse2106/Quallenkino-Empfehlungen) (formerly "Local Recommendations"). The plugin loads the list daily; the library is not changed.
+Disney+-like "worlds" (Marvel, Star Wars, DC, Pixar, Disney, DreamWorks, Illumination, Wizarding World, Middle-earth, James Bond, Jurassic Park, Studio Ghibli, Bud Spencer & Terence Hill, Star Trek, Alien & Predator, horror classics, Fast & Furious, Mission: Impossible, Planet of the Apes) as a list for the Jellyfin plugin [Quallenkinoplugin für Jellyfin](https://github.com/DrdotHouse2106/Quallenkino-Empfehlungen) (formerly "Local Recommendations"). The plugin loads the list daily; the library is not changed.
 
 Plugin URL (default since LocalRecs 12.12.0, setting "Welten-Liste"): `https://raw.githubusercontent.com/DrdotHouse2106/Quallenkino-Welten/main/welten.json`
 
@@ -14,7 +14,9 @@ Plugin URL (default since LocalRecs 12.12.0, setting "Welten-Liste"): `https://r
 - `welten.json` – generated list for the plugin (do not edit).
 - `scripts/aktualisieren.py` – builds `welten.json` from `regeln.json` and TMDB. Manual entries are never lost (they live in `regeln.json`, which the script only reads), and titles once in `welten.json` stay unless excluded.
 
-The GitHub Action runs weekly, on changes to `regeln.json` and on demand. It needs a repository secret `TMDB_API_KEY` (TMDB v3 API key or v4 read token); without it only `regeln.json` changes are applied.
+The GitHub Action runs weekly, on changes to `regeln.json` and on demand. It needs a repository secret `TMDB_API_KEY` (TMDB v3 API key or v4 read token); without it only `regeln.json` changes are applied. Its commit message says what changed (e.g. "Welten aktualisiert: Marvel +2, DC −1", followed by the titles).
+
+The `pruefen.yml` workflow runs on every pull request and on pushes to `main`: it runs the tests (`python3 -m unittest discover -s scripts` – script, form of `regeln.json`, profile image catalog `icons/icons.json`: every entry points to an existing file, no orphaned images) and checks that `regeln.json` can be applied. It needs no TMDB key.
 
 Data: [TMDB](https://www.themoviedb.org). This product uses the TMDB API but is not endorsed or certified by TMDB.
 

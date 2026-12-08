@@ -2198,6 +2198,126 @@
      "min_stimmen_fehlend": 300
     }
    ]
+  },
+  {
+   "name": "Fast & Furious",
+   "id": "fast-furious",
+   "logo": [
+    "fanart:collection/9485"
+   ],
+   "studios": [],
+   "sammlungen": [
+    "Fast & Furious",
+    "The Fast and the Furious"
+   ],
+   "tmdb": {
+    "sammlungen": [
+     9485
+    ]
+   },
+   "titel": [
+    {
+     "tmdb": "95594",
+     "typ": "serie",
+     "name": "Fast & Furious Spy Racers"
+    }
+   ],
+   "ausschluss": [],
+   "abschnitte": [
+    {
+     "name": "Filme",
+     "typ": "film"
+    },
+    {
+     "name": "Serien",
+     "typ": "serie"
+    }
+   ]
+  },
+  {
+   "name": "Mission: Impossible",
+   "id": "mission-impossible",
+   "logo": [
+    "fanart:collection/87359"
+   ],
+   "studios": [],
+   "sammlungen": [
+    "Mission: Impossible"
+   ],
+   "tmdb": {
+    "sammlungen": [
+     87359
+    ],
+    "suche": [
+     {
+      "titel": "Mission: Impossible",
+      "jahr": 1966,
+      "typ": "serie"
+     },
+     {
+      "titel": "Mission: Impossible",
+      "jahr": 1988,
+      "typ": "serie"
+     }
+    ]
+   },
+   "titel": [],
+   "ausschluss": [],
+   "abschnitte": [
+    {
+     "name": "Filme",
+     "typ": "film"
+    },
+    {
+     "name": "Serien",
+     "typ": "serie"
+    }
+   ]
+  },
+  {
+   "name": "Planet der Affen",
+   "logo": [
+    "fanart:collection/173710",
+    "fanart:collection/1709"
+   ],
+   "studios": [],
+   "sammlungen": [
+    "Planet der Affen",
+    "Planet of the Apes"
+   ],
+   "tmdb": {
+    "sammlungen": [
+     1709,
+     173710
+    ]
+   },
+   "titel": [
+    {
+     "tmdb": "869",
+     "typ": "film",
+     "name": "Planet der Affen"
+    },
+    {
+     "tmdb": "19",
+     "typ": "serie",
+     "name": "Planet der Affen"
+    },
+    {
+     "tmdb": "12443",
+     "typ": "serie",
+     "name": "Return to the Planet of the Apes"
+    }
+   ],
+   "ausschluss": [],
+   "abschnitte": [
+    {
+     "name": "Reihen",
+     "je_reihe": true
+    },
+    {
+     "name": "Weitere"
+    }
+   ]
   }
  ]
 }

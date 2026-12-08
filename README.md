@@ -4,7 +4,7 @@
 
 *[English version](README.en.md)*
 
-„Welten“ wie bei Disney+ – Marvel, Star Wars, DC, Pixar, Disney, DreamWorks, Illumination, Wizarding World, Mittelerde, James Bond, Jurassic Park, Studio Ghibli, Bud Spencer & Terence Hill, Star Trek, Alien & Predator, Horror-Klassiker – als Liste für das Jellyfin-Plugin [Quallenkinoplugin für Jellyfin](https://github.com/DrdotHouse2106/Quallenkino-Empfehlungen) (früher „Local Recommendations“). Das Plugin lädt die Liste täglich und zeigt die Welten in Apps wie Quallenkino persönlich sortiert an. Die Jellyfin-Bibliothek wird dabei nicht verändert.
+„Welten“ wie bei Disney+ – Marvel, Star Wars, DC, Pixar, Disney, DreamWorks, Illumination, Wizarding World, Mittelerde, James Bond, Jurassic Park, Studio Ghibli, Bud Spencer & Terence Hill, Star Trek, Alien & Predator, Horror-Klassiker, Fast & Furious, Mission: Impossible, Planet der Affen – als Liste für das Jellyfin-Plugin [Quallenkinoplugin für Jellyfin](https://github.com/DrdotHouse2106/Quallenkino-Empfehlungen) (früher „Local Recommendations“). Das Plugin lädt die Liste täglich und zeigt die Welten in Apps wie Quallenkino persönlich sortiert an. Die Jellyfin-Bibliothek wird dabei nicht verändert.
 
 **Adresse für das Plugin** (Standard ab LocalRecs 12.12.0, Einstellung „Welten-Liste“):
 
@@ -26,7 +26,9 @@ https://raw.githubusercontent.com/DrdotHouse2106/Quallenkino-Welten/main/welten.
 
 ## Automatische Aktualisierung
 
-Die GitHub Action [`aktualisieren.yml`](.github/workflows/aktualisieren.yml) läuft jeden Montag, nach jeder Änderung an `regeln.json` und auf Knopfdruck (**Actions → Welten aktualisieren → Run workflow**). Sie fragt TMDB nach neuen Titeln (auch angekündigten) und committet `welten.json`, wenn sich etwas geändert hat.
+Die GitHub Action [`aktualisieren.yml`](.github/workflows/aktualisieren.yml) läuft jeden Montag, nach jeder Änderung an `regeln.json` und auf Knopfdruck (**Actions → Welten aktualisieren → Run workflow**). Sie fragt TMDB nach neuen Titeln (auch angekündigten) und committet `welten.json`, wenn sich etwas geändert hat. Der Commit nennt, was sich geändert hat (z. B. „Welten aktualisiert: Marvel +2, DC −1“, darunter die Titel).
+
+Der Workflow [`pruefen.yml`](.github/workflows/pruefen.yml) läuft bei jedem Pull Request und bei Pushes auf `main`: Er führt die Tests aus (Skript, Formfehler in `regeln.json`, Profilbild-Katalog `icons/icons.json`) und probiert, ob sich `regeln.json` übernehmen lässt. Er braucht keinen TMDB-Schlüssel.
 
 Dafür braucht das Repository einen **TMDB-API-Schlüssel** als Secret: **Settings → Secrets and variables → Actions → New repository secret**, Name `TMDB_API_KEY`, Wert = API-Schlüssel (v3) oder Lese-Token (v4) von [themoviedb.org](https://www.themoviedb.org/settings/api). Ohne Secret übernimmt die Action nur Änderungen aus `regeln.json`.
 
@@ -79,7 +81,7 @@ Platzhalter-Titel ohne echten Namen (`Untitled …`, z. B. „Untitled X-Men Fil
 ## Lokal ausführen
 
 ```bash
-python3 -m unittest discover -s scripts           # Tests
+python3 -m unittest discover -s scripts           # Tests (Skript, regeln.json, icons.json)
 TMDB_API_KEY=... python3 scripts/aktualisieren.py  # mit TMDB
 python3 scripts/aktualisieren.py --ohne-tmdb       # nur regeln.json übernehmen
 python3 scripts/aktualisieren.py --pruefen         # nichts schreiben
@@ -120,5 +122,5 @@ https://raw.githubusercontent.com/DrdotHouse2106/Quallenkino-Welten/main/icons/i
 
 **Eigene Zeichnungen:** Die Kategorien Superhelden, Märchen & Magie und Weltraum-Abenteuer zeichnet DrdotHouse2106 selbst, ebenfalls unter CC BY-SA 4.0. Die Quelle ist [`icons/quellen/zeichnen.py`](icons/quellen/zeichnen.py) und erzeugt SVGs in `icons/quellen/svg/`. Die Figuren erinnern nur an bekannte Welten. Es sind keine offiziellen Figuren, sie haben keine Logos und keine Namen.
 
-**Neue Figur:** PNG in den passenden Ordner legen und in `icons.json` eintragen. Bitte nur Bilder verwenden, die frei weitergegeben werden dürfen, und die Quelle in [`icons/LIZENZ.md`](icons/LIZENZ.md) nennen.
+**Neue Figur:** PNG in den passenden Ordner legen und in `icons.json` eintragen (mit `openmoji`-Kennung oder `"quelle": "eigen"`). Die Tests prüfen, dass jeder Eintrag auf eine vorhandene Datei zeigt und kein Bild ohne Eintrag herumliegt. Bitte nur Bilder verwenden, die frei weitergegeben werden dürfen, und die Quelle in [`icons/LIZENZ.md`](icons/LIZENZ.md) nennen.
 
