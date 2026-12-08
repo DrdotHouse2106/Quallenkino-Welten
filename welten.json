@@ -15019,6 +15019,11 @@
      "tmdb": "1852171",
      "typ": "film",
      "name": "The Super Mario Odyssey Movie"
+    },
+    {
+     "tmdb": "1866031",
+     "typ": "film",
+     "name": "Sing: Holiday Dance-Off"
     }
    ],
    "ausschluss": []
@@ -19936,6 +19941,781 @@
      ],
      "stimmen": 0,
      "abschnitt": "Texas Chainsaw Massacre"
+    }
+   ],
+   "ausschluss": []
+  },
+  {
+   "name": "Fast & Furious",
+   "id": "fast-furious",
+   "logo": [
+    "fanart:collection/9485"
+   ],
+   "abschnitte": [
+    {
+     "name": "Filme"
+    },
+    {
+     "name": "Serien"
+    }
+   ],
+   "studios": [],
+   "sammlungen": [
+    "Fast & Furious",
+    "The Fast and the Furious"
+   ],
+   "titel": [
+    {
+     "tmdb": "95594",
+     "typ": "serie",
+     "name": "Fast & Furious Spy Racers",
+     "jahr": 2019,
+     "genres": [
+      16,
+      10759,
+      10762,
+      10751
+     ],
+     "reihe": null,
+     "reihe_name": null,
+     "firmen": [
+      521,
+      33
+     ],
+     "stimmen": 2212,
+     "abschnitt": "Serien"
+    },
+    {
+     "tmdb": "9799",
+     "typ": "film",
+     "name": "The Fast and the Furious",
+     "jahr": 2001,
+     "genres": [
+      28,
+      80,
+      53
+     ],
+     "reihe": 9485,
+     "reihe_name": "The Fast and the Furious Filmreihe",
+     "firmen": [
+      26281,
+      33,
+      333,
+      26282
+     ],
+     "stimmen": 11417,
+     "abschnitt": "Filme"
+    },
+    {
+     "tmdb": "584",
+     "typ": "film",
+     "name": "2 Fast 2 Furious",
+     "jahr": 2003,
+     "genres": [
+      28,
+      80,
+      53
+     ],
+     "reihe": 9485,
+     "reihe_name": "The Fast and the Furious Filmreihe",
+     "firmen": [
+      26281,
+      24,
+      333,
+      33
+     ],
+     "stimmen": 8586,
+     "abschnitt": "Filme"
+    },
+    {
+     "tmdb": "9615",
+     "typ": "film",
+     "name": "The Fast and the Furious: Tokyo Drift",
+     "jahr": 2006,
+     "genres": [
+      28,
+      80,
+      53
+     ],
+     "reihe": 9485,
+     "reihe_name": "The Fast and the Furious Filmreihe",
+     "firmen": [
+      103453,
+      333,
+      7295,
+      33
+     ],
+     "stimmen": 8090,
+     "abschnitt": "Filme"
+    },
+    {
+     "tmdb": "13804",
+     "typ": "film",
+     "name": "Fast & Furious - Neues Modell. Originalteile.",
+     "jahr": 2009,
+     "genres": [
+      28,
+      80,
+      53
+     ],
+     "reihe": 9485,
+     "reihe_name": "The Fast and the Furious Filmreihe",
+     "firmen": [
+      33,
+      7295,
+      333,
+      1225
+     ],
+     "stimmen": 8204,
+     "abschnitt": "Filme"
+    },
+    {
+     "tmdb": "51497",
+     "typ": "film",
+     "name": "Fast & Furious Five",
+     "jahr": 2011,
+     "genres": [
+      28,
+      53,
+      80
+     ],
+     "reihe": 9485,
+     "reihe_name": "The Fast and the Furious Filmreihe",
+     "firmen": [
+      333,
+      33,
+      1225
+     ],
+     "stimmen": 9291,
+     "abschnitt": "Filme"
+    },
+    {
+     "tmdb": "82992",
+     "typ": "film",
+     "name": "Fast & Furious 6",
+     "jahr": 2013,
+     "genres": [
+      28,
+      53,
+      80
+     ],
+     "reihe": 9485,
+     "reihe_name": "The Fast and the Furious Filmreihe",
+     "firmen": [
+      7295,
+      333,
+      1225,
+      33
+     ],
+     "stimmen": 11541,
+     "abschnitt": "Filme"
+    },
+    {
+     "tmdb": "168259",
+     "typ": "film",
+     "name": "Fast & Furious 7",
+     "jahr": 2015,
+     "genres": [
+      28,
+      80,
+      53
+     ],
+     "reihe": 9485,
+     "reihe_name": "The Fast and the Furious Filmreihe",
+     "firmen": [
+      333,
+      1225,
+      33
+     ],
+     "stimmen": 11687,
+     "abschnitt": "Filme"
+    },
+    {
+     "tmdb": "337339",
+     "typ": "film",
+     "name": "Fast & Furious 8",
+     "jahr": 2017,
+     "genres": [
+      28,
+      80,
+      53
+     ],
+     "reihe": 9485,
+     "reihe_name": "The Fast and the Furious Filmreihe",
+     "firmen": [
+      333,
+      1225,
+      33
+     ],
+     "stimmen": 11155,
+     "abschnitt": "Filme"
+    },
+    {
+     "tmdb": "384018",
+     "typ": "film",
+     "name": "Fast & Furious: Hobbs & Shaw",
+     "jahr": 2019,
+     "genres": [
+      28,
+      12,
+      35
+     ],
+     "reihe": 9485,
+     "reihe_name": "The Fast and the Furious Filmreihe",
+     "firmen": [
+      25998,
+      73669,
+      33
+     ],
+     "stimmen": 8080,
+     "abschnitt": "Filme"
+    },
+    {
+     "tmdb": "385128",
+     "typ": "film",
+     "name": "Fast & Furious 9",
+     "jahr": 2021,
+     "genres": [
+      28,
+      12,
+      80
+     ],
+     "reihe": 9485,
+     "reihe_name": "The Fast and the Furious Filmreihe",
+     "firmen": [
+      333,
+      1225,
+      34530,
+      33,
+      105052
+     ],
+     "stimmen": 8006,
+     "abschnitt": "Filme"
+    },
+    {
+     "tmdb": "385687",
+     "typ": "film",
+     "name": "Fast & Furious 10",
+     "jahr": 2023,
+     "genres": [
+      28,
+      80,
+      53
+     ],
+     "reihe": 9485,
+     "reihe_name": "The Fast and the Furious Filmreihe",
+     "firmen": [
+      33,
+      333,
+      1225,
+      34530
+     ],
+     "stimmen": 6674,
+     "abschnitt": "Filme"
+    },
+    {
+     "tmdb": "755679",
+     "typ": "film",
+     "name": "Fast Forever",
+     "jahr": 2028,
+     "genres": [
+      28,
+      80,
+      53
+     ],
+     "reihe": 9485,
+     "reihe_name": "The Fast and the Furious Filmreihe",
+     "firmen": [
+      33,
+      1225,
+      333,
+      34530
+     ],
+     "stimmen": 0,
+     "abschnitt": "Filme"
+    }
+   ],
+   "ausschluss": []
+  },
+  {
+   "name": "Mission: Impossible",
+   "id": "mission-impossible",
+   "logo": [
+    "fanart:collection/87359"
+   ],
+   "abschnitte": [
+    {
+     "name": "Filme"
+    },
+    {
+     "name": "Serien"
+    }
+   ],
+   "studios": [],
+   "sammlungen": [
+    "Mission: Impossible"
+   ],
+   "titel": [
+    {
+     "tmdb": "4357",
+     "typ": "serie",
+     "name": "Kobra übernehmen Sie",
+     "jahr": 1966,
+     "genres": [
+      10759,
+      80,
+      18
+     ],
+     "reihe": null,
+     "reihe_name": null,
+     "firmen": [
+      39856,
+      9223
+     ],
+     "stimmen": 336,
+     "abschnitt": "Serien"
+    },
+    {
+     "tmdb": "9894",
+     "typ": "serie",
+     "name": "In geheimer Mission",
+     "jahr": 1988,
+     "genres": [
+      18,
+      10759,
+      80
+     ],
+     "reihe": null,
+     "reihe_name": null,
+     "firmen": [
+      157509,
+      1081
+     ],
+     "stimmen": 232,
+     "abschnitt": "Serien"
+    },
+    {
+     "tmdb": "954",
+     "typ": "film",
+     "name": "Mission: Impossible",
+     "jahr": 1996,
+     "genres": [
+      12,
+      28,
+      53
+     ],
+     "reihe": 87359,
+     "reihe_name": "Mission: Impossible Filmreihe",
+     "firmen": [
+      4,
+      44
+     ],
+     "stimmen": 10543,
+     "abschnitt": "Filme"
+    },
+    {
+     "tmdb": "955",
+     "typ": "film",
+     "name": "Mission: Impossible II",
+     "jahr": 2000,
+     "genres": [
+      12,
+      28,
+      53
+     ],
+     "reihe": 87359,
+     "reihe_name": "Mission: Impossible Filmreihe",
+     "firmen": [
+      4,
+      44,
+      306325
+     ],
+     "stimmen": 8021,
+     "abschnitt": "Filme"
+    },
+    {
+     "tmdb": "956",
+     "typ": "film",
+     "name": "Mission: Impossible III",
+     "jahr": 2006,
+     "genres": [
+      12,
+      28,
+      53
+     ],
+     "reihe": 87359,
+     "reihe_name": "Mission: Impossible Filmreihe",
+     "firmen": [
+      4,
+      44,
+      306329
+     ],
+     "stimmen": 8051,
+     "abschnitt": "Filme"
+    },
+    {
+     "tmdb": "56292",
+     "typ": "film",
+     "name": "Mission: Impossible - Phantom Protokoll",
+     "jahr": 2011,
+     "genres": [
+      28,
+      53,
+      12
+     ],
+     "reihe": 87359,
+     "reihe_name": "Mission: Impossible Filmreihe",
+     "firmen": [
+      4,
+      11461,
+      21777,
+      82819
+     ],
+     "stimmen": 11238,
+     "abschnitt": "Filme"
+    },
+    {
+     "tmdb": "177677",
+     "typ": "film",
+     "name": "Mission: Impossible - Rogue Nation",
+     "jahr": 2015,
+     "genres": [
+      28,
+      12
+     ],
+     "reihe": 87359,
+     "reihe_name": "Mission: Impossible Filmreihe",
+     "firmen": [
+      4,
+      11461,
+      69485,
+      82819,
+      11413,
+      69484
+     ],
+     "stimmen": 10170,
+     "abschnitt": "Filme"
+    },
+    {
+     "tmdb": "353081",
+     "typ": "film",
+     "name": "Mission: Impossible - Fallout",
+     "jahr": 2018,
+     "genres": [
+      28,
+      12
+     ],
+     "reihe": 87359,
+     "reihe_name": "Mission: Impossible Filmreihe",
+     "firmen": [
+      4,
+      11461,
+      82819,
+      21777
+     ],
+     "stimmen": 9627,
+     "abschnitt": "Filme"
+    },
+    {
+     "tmdb": "575264",
+     "typ": "film",
+     "name": "Mission: Impossible - Dead Reckoning Teil Eins",
+     "jahr": 2023,
+     "genres": [
+      28,
+      12,
+      53
+     ],
+     "reihe": 87359,
+     "reihe_name": "Mission: Impossible Filmreihe",
+     "firmen": [
+      4,
+      82819,
+      21777
+     ],
+     "stimmen": 5580,
+     "abschnitt": "Filme"
+    },
+    {
+     "tmdb": "575265",
+     "typ": "film",
+     "name": "Mission: Impossible – The Final Reckoning",
+     "jahr": 2025,
+     "genres": [
+      28,
+      53,
+      12
+     ],
+     "reihe": 87359,
+     "reihe_name": "Mission: Impossible Filmreihe",
+     "firmen": [
+      4,
+      82819,
+      21777
+     ],
+     "stimmen": 3400,
+     "abschnitt": "Filme"
+    }
+   ],
+   "ausschluss": []
+  },
+  {
+   "name": "Planet der Affen",
+   "logo": [
+    "fanart:collection/173710",
+    "fanart:collection/1709"
+   ],
+   "abschnitte": [
+    {
+     "name": "Planet der Affen (Original)"
+    },
+    {
+     "name": "Planet der Affen (Remake)"
+    },
+    {
+     "name": "Weitere"
+    }
+   ],
+   "studios": [],
+   "sammlungen": [
+    "Planet der Affen",
+    "Planet of the Apes"
+   ],
+   "titel": [
+    {
+     "tmdb": "869",
+     "typ": "film",
+     "name": "Planet der Affen",
+     "jahr": 2001,
+     "genres": [
+      53,
+      878,
+      28,
+      12
+     ],
+     "reihe": null,
+     "reihe_name": null,
+     "firmen": [
+      25,
+      80
+     ],
+     "stimmen": 4648,
+     "abschnitt": "Weitere"
+    },
+    {
+     "tmdb": "19",
+     "typ": "serie",
+     "name": "Planet der Affen",
+     "jahr": 1974,
+     "genres": [
+      10765,
+      10759,
+      18
+     ],
+     "reihe": null,
+     "reihe_name": null,
+     "firmen": [
+      1556
+     ],
+     "stimmen": 111,
+     "abschnitt": "Weitere"
+    },
+    {
+     "tmdb": "12443",
+     "typ": "serie",
+     "name": "Return to the Planet of the Apes",
+     "jahr": 1975,
+     "genres": [
+      10765,
+      16
+     ],
+     "reihe": null,
+     "reihe_name": null,
+     "firmen": [
+      8402,
+      1556
+     ],
+     "stimmen": 69,
+     "abschnitt": "Weitere"
+    },
+    {
+     "tmdb": "871",
+     "typ": "film",
+     "name": "Planet der Affen",
+     "jahr": 1968,
+     "genres": [
+      878,
+      12,
+      18,
+      28
+     ],
+     "reihe": 1709,
+     "reihe_name": "Planet der Affen (Original) Filmreihe",
+     "firmen": [
+      12943,
+      25
+     ],
+     "stimmen": 4227,
+     "abschnitt": "Planet der Affen (Original)"
+    },
+    {
+     "tmdb": "1685",
+     "typ": "film",
+     "name": "Rückkehr zum Planet der Affen",
+     "jahr": 1970,
+     "genres": [
+      12,
+      878,
+      9648
+     ],
+     "reihe": 1709,
+     "reihe_name": "Planet der Affen (Original) Filmreihe",
+     "firmen": [
+      12943,
+      25
+     ],
+     "stimmen": 1559,
+     "abschnitt": "Planet der Affen (Original)"
+    },
+    {
+     "tmdb": "1687",
+     "typ": "film",
+     "name": "Flucht vom Planet der Affen",
+     "jahr": 1971,
+     "genres": [
+      28,
+      878
+     ],
+     "reihe": 1709,
+     "reihe_name": "Planet der Affen (Original) Filmreihe",
+     "firmen": [
+      12943,
+      25
+     ],
+     "stimmen": 1311,
+     "abschnitt": "Planet der Affen (Original)"
+    },
+    {
+     "tmdb": "1688",
+     "typ": "film",
+     "name": "Eroberung vom Planet der Affen",
+     "jahr": 1972,
+     "genres": [
+      28,
+      878
+     ],
+     "reihe": 1709,
+     "reihe_name": "Planet der Affen (Original) Filmreihe",
+     "firmen": [
+      12943,
+      25
+     ],
+     "stimmen": 1156,
+     "abschnitt": "Planet der Affen (Original)"
+    },
+    {
+     "tmdb": "1705",
+     "typ": "film",
+     "name": "Die Schlacht um den Planet der Affen",
+     "jahr": 1973,
+     "genres": [
+      28,
+      878
+     ],
+     "reihe": 1709,
+     "reihe_name": "Planet der Affen (Original) Filmreihe",
+     "firmen": [
+      22542,
+      25
+     ],
+     "stimmen": 1127,
+     "abschnitt": "Planet der Affen (Original)"
+    },
+    {
+     "tmdb": "61791",
+     "typ": "film",
+     "name": "Planet der Affen - Prevolution",
+     "jahr": 2011,
+     "genres": [
+      53,
+      28,
+      18,
+      878
+     ],
+     "reihe": 173710,
+     "reihe_name": "Planet der Affen (Remake) Filmreihe",
+     "firmen": [
+      444,
+      7076,
+      290,
+      10893,
+      25
+     ],
+     "stimmen": 13322,
+     "abschnitt": "Planet der Affen (Remake)"
+    },
+    {
+     "tmdb": "119450",
+     "typ": "film",
+     "name": "Planet der Affen - Revolution",
+     "jahr": 2014,
+     "genres": [
+      878,
+      28,
+      18,
+      53
+     ],
+     "reihe": 173710,
+     "reihe_name": "Planet der Affen (Remake) Filmreihe",
+     "firmen": [
+      22213,
+      7076,
+      290,
+      25
+     ],
+     "stimmen": 12719,
+     "abschnitt": "Planet der Affen (Remake)"
+    },
+    {
+     "tmdb": "281338",
+     "typ": "film",
+     "name": "Planet der Affen - Survival",
+     "jahr": 2017,
+     "genres": [
+      18,
+      878,
+      10752
+     ],
+     "reihe": 173710,
+     "reihe_name": "Planet der Affen (Remake) Filmreihe",
+     "firmen": [
+      25,
+      22213,
+      7076
+     ],
+     "stimmen": 10158,
+     "abschnitt": "Planet der Affen (Remake)"
+    },
+    {
+     "tmdb": "653346",
+     "typ": "film",
+     "name": "Planet der Affen: New Kingdom",
+     "jahr": 2024,
+     "genres": [
+      878,
+      12,
+      28
+     ],
+     "reihe": 173710,
+     "reihe_name": "Planet der Affen (Remake) Filmreihe",
+     "firmen": [
+      127928,
+      133024,
+      89254,
+      22213
+     ],
+     "stimmen": 4629,
+     "abschnitt": "Planet der Affen (Remake)"
     }
    ],
    "ausschluss": []
