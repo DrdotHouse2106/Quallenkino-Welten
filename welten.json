@@ -6,6 +6,970 @@
   {
    "name": "Marvel",
    "logo": "https://image.tmdb.org/t/p/w500/hUzeosd33nzE5MCNsZxCGEKTXaQ.png",
+   "chronologie": [
+    {
+     "abschnitt": "MCU – nach Handlungszeit"
+    },
+    {
+     "tmdb": "241388",
+     "typ": "serie",
+     "label": "1260 v. Chr. – 1896"
+    },
+    {
+     "tmdb": "1771",
+     "typ": "film",
+     "label": "1943–1945"
+    },
+    {
+     "tmdb": "211387",
+     "typ": "film",
+     "label": "1946"
+    },
+    {
+     "tmdb": "299537",
+     "typ": "film",
+     "label": "1995"
+    },
+    {
+     "tmdb": "1726",
+     "typ": "film",
+     "label": "2008"
+    },
+    {
+     "tmdb": "10138",
+     "typ": "film",
+     "label": "2010"
+    },
+    {
+     "tmdb": "1724",
+     "typ": "film",
+     "label": "2010"
+    },
+    {
+     "tmdb": "76535",
+     "typ": "film",
+     "label": "2010"
+    },
+    {
+     "tmdb": "10195",
+     "typ": "film",
+     "label": "2010"
+    },
+    {
+     "tmdb": "76122",
+     "typ": "film",
+     "label": "2010"
+    },
+    {
+     "tmdb": "24428",
+     "typ": "film",
+     "label": "2012"
+    },
+    {
+     "tmdb": "119569",
+     "typ": "film",
+     "label": "2012"
+    },
+    {
+     "tmdb": "76338",
+     "typ": "film",
+     "label": "2013"
+    },
+    {
+     "tmdb": "68721",
+     "typ": "film",
+     "label": "2013"
+    },
+    {
+     "tmdb": "253980",
+     "typ": "film",
+     "label": "2014"
+    },
+    {
+     "tmdb": "100402",
+     "typ": "film",
+     "label": "2014"
+    },
+    {
+     "tmdb": "118340",
+     "typ": "film",
+     "label": "2014"
+    },
+    {
+     "tmdb": "283995",
+     "typ": "film",
+     "label": "2014"
+    },
+    {
+     "tmdb": "232125",
+     "typ": "serie",
+     "label": "2014",
+     "staffeln": [
+      1
+     ]
+    },
+    {
+     "tmdb": "232125",
+     "typ": "serie",
+     "label": "2014",
+     "staffeln": [
+      2
+     ]
+    },
+    {
+     "tmdb": "61889",
+     "typ": "serie",
+     "label": "2015",
+     "staffeln": [
+      1
+     ]
+    },
+    {
+     "tmdb": "38472",
+     "typ": "serie",
+     "label": "2015",
+     "staffeln": [
+      1
+     ]
+    },
+    {
+     "tmdb": "99861",
+     "typ": "film",
+     "label": "2015"
+    },
+    {
+     "tmdb": "102899",
+     "typ": "film",
+     "label": "2015"
+    },
+    {
+     "tmdb": "61889",
+     "typ": "serie",
+     "label": "2015",
+     "staffeln": [
+      2
+     ]
+    },
+    {
+     "tmdb": "62126",
+     "typ": "serie",
+     "label": "2015",
+     "staffeln": [
+      1
+     ]
+    },
+    {
+     "tmdb": "62127",
+     "typ": "serie",
+     "label": "2016",
+     "staffeln": [
+      1
+     ]
+    },
+    {
+     "tmdb": "62285",
+     "typ": "serie",
+     "label": "2016"
+    },
+    {
+     "tmdb": "271110",
+     "typ": "film",
+     "label": "2016"
+    },
+    {
+     "tmdb": "497698",
+     "typ": "film",
+     "label": "2016"
+    },
+    {
+     "tmdb": "284054",
+     "typ": "film",
+     "label": "2016"
+    },
+    {
+     "tmdb": "315635",
+     "typ": "film",
+     "label": "2016"
+    },
+    {
+     "tmdb": "67178",
+     "typ": "serie",
+     "label": "2016",
+     "staffeln": [
+      1
+     ]
+    },
+    {
+     "tmdb": "284052",
+     "typ": "film",
+     "label": "2016–2017"
+    },
+    {
+     "tmdb": "38472",
+     "typ": "serie",
+     "label": "2017",
+     "staffeln": [
+      2
+     ]
+    },
+    {
+     "tmdb": "62126",
+     "typ": "serie",
+     "label": "2017",
+     "staffeln": [
+      2
+     ]
+    },
+    {
+     "tmdb": "62127",
+     "typ": "serie",
+     "label": "2017",
+     "staffeln": [
+      2
+     ]
+    },
+    {
+     "tmdb": "61889",
+     "typ": "serie",
+     "label": "2017",
+     "staffeln": [
+      3
+     ]
+    },
+    {
+     "tmdb": "284053",
+     "typ": "film",
+     "label": "2017"
+    },
+    {
+     "tmdb": "67178",
+     "typ": "serie",
+     "label": "2018",
+     "staffeln": [
+      2
+     ]
+    },
+    {
+     "tmdb": "38472",
+     "typ": "serie",
+     "label": "2018",
+     "staffeln": [
+      3
+     ]
+    },
+    {
+     "tmdb": "363088",
+     "typ": "film",
+     "label": "2018"
+    },
+    {
+     "tmdb": "299536",
+     "typ": "film",
+     "label": "2018"
+    },
+    {
+     "tmdb": "299534",
+     "typ": "film",
+     "label": "2018–2023"
+    },
+    {
+     "tmdb": "84958",
+     "typ": "serie",
+     "label": "Außerhalb der Zeit",
+     "staffeln": [
+      1
+     ]
+    },
+    {
+     "tmdb": "91363",
+     "typ": "serie",
+     "label": "Multiversum",
+     "staffeln": [
+      1
+     ]
+    },
+    {
+     "tmdb": "138505",
+     "typ": "serie",
+     "label": "2023 (andere Realität)"
+    },
+    {
+     "tmdb": "85271",
+     "typ": "serie",
+     "label": "2023"
+    },
+    {
+     "tmdb": "566525",
+     "typ": "film",
+     "label": "2024"
+    },
+    {
+     "tmdb": "88396",
+     "typ": "serie",
+     "label": "2024"
+    },
+    {
+     "tmdb": "429617",
+     "typ": "film",
+     "label": "2024"
+    },
+    {
+     "tmdb": "524434",
+     "typ": "film",
+     "label": "2024"
+    },
+    {
+     "tmdb": "634649",
+     "typ": "film",
+     "label": "2024"
+    },
+    {
+     "tmdb": "453395",
+     "typ": "film",
+     "label": "2024"
+    },
+    {
+     "tmdb": "88329",
+     "typ": "serie",
+     "label": "2024"
+    },
+    {
+     "tmdb": "92749",
+     "typ": "serie",
+     "label": "2025"
+    },
+    {
+     "tmdb": "505642",
+     "typ": "film",
+     "label": "2025"
+    },
+    {
+     "tmdb": "122226",
+     "typ": "serie",
+     "label": "2025"
+    },
+    {
+     "tmdb": "92783",
+     "typ": "serie",
+     "label": "2025"
+    },
+    {
+     "tmdb": "92782",
+     "typ": "serie",
+     "label": "2025"
+    },
+    {
+     "tmdb": "616037",
+     "typ": "film",
+     "label": "2025"
+    },
+    {
+     "tmdb": "114471",
+     "typ": "serie",
+     "label": "2025"
+    },
+    {
+     "tmdb": "894205",
+     "typ": "film",
+     "label": "Zeit offen"
+    },
+    {
+     "tmdb": "774752",
+     "typ": "film",
+     "label": "2025"
+    },
+    {
+     "tmdb": "640146",
+     "typ": "film",
+     "label": "2026"
+    },
+    {
+     "tmdb": "447365",
+     "typ": "film",
+     "label": "2026"
+    },
+    {
+     "tmdb": "114472",
+     "typ": "serie",
+     "label": "2026"
+    },
+    {
+     "tmdb": "609681",
+     "typ": "film",
+     "label": "2026"
+    },
+    {
+     "tmdb": "84958",
+     "typ": "serie",
+     "label": "Außerhalb der Zeit",
+     "staffeln": [
+      2
+     ]
+    },
+    {
+     "tmdb": "91363",
+     "typ": "serie",
+     "label": "Multiversum",
+     "staffeln": [
+      2
+     ]
+    },
+    {
+     "tmdb": "533535",
+     "typ": "film",
+     "label": "2024 (andere Erde)"
+    },
+    {
+     "tmdb": "138501",
+     "typ": "serie",
+     "label": "2026"
+    },
+    {
+     "tmdb": "91363",
+     "typ": "serie",
+     "label": "Multiversum",
+     "staffeln": [
+      3
+     ]
+    },
+    {
+     "tmdb": "202555",
+     "typ": "serie",
+     "label": "2026–2027",
+     "staffeln": [
+      1
+     ]
+    },
+    {
+     "tmdb": "822119",
+     "typ": "film",
+     "label": "2027"
+    },
+    {
+     "tmdb": "986056",
+     "typ": "film",
+     "label": "2027"
+    },
+    {
+     "tmdb": "617126",
+     "typ": "film",
+     "label": "1964 (andere Erde)"
+    },
+    {
+     "tmdb": "198178",
+     "typ": "serie",
+     "label": "2025–2027"
+    },
+    {
+     "tmdb": "202555",
+     "typ": "serie",
+     "label": "2027",
+     "staffeln": [
+      2
+     ]
+    },
+    {
+     "tmdb": "1439930",
+     "typ": "film",
+     "label": "2027"
+    },
+    {
+     "tmdb": "969681",
+     "typ": "film",
+     "label": "2028"
+    },
+    {
+     "tmdb": "213375",
+     "typ": "serie",
+     "label": "2028"
+    },
+    {
+     "tmdb": "1003596",
+     "typ": "film",
+     "label": "2028"
+    },
+    {
+     "abschnitt": "MCU – nach Erscheinung"
+    },
+    {
+     "tmdb": "1726",
+     "typ": "film",
+     "label": "2008"
+    },
+    {
+     "tmdb": "1724",
+     "typ": "film",
+     "label": "2008"
+    },
+    {
+     "tmdb": "10138",
+     "typ": "film",
+     "label": "2010"
+    },
+    {
+     "tmdb": "10195",
+     "typ": "film",
+     "label": "2011"
+    },
+    {
+     "tmdb": "1771",
+     "typ": "film",
+     "label": "2011"
+    },
+    {
+     "tmdb": "76122",
+     "typ": "film",
+     "label": "2011"
+    },
+    {
+     "tmdb": "76535",
+     "typ": "film",
+     "label": "2011"
+    },
+    {
+     "tmdb": "24428",
+     "typ": "film",
+     "label": "2012"
+    },
+    {
+     "tmdb": "119569",
+     "typ": "film",
+     "label": "2012"
+    },
+    {
+     "tmdb": "68721",
+     "typ": "film",
+     "label": "2013"
+    },
+    {
+     "tmdb": "211387",
+     "typ": "film",
+     "label": "2013"
+    },
+    {
+     "tmdb": "76338",
+     "typ": "film",
+     "label": "2013"
+    },
+    {
+     "tmdb": "253980",
+     "typ": "film",
+     "label": "2014"
+    },
+    {
+     "tmdb": "100402",
+     "typ": "film",
+     "label": "2014"
+    },
+    {
+     "tmdb": "118340",
+     "typ": "film",
+     "label": "2014"
+    },
+    {
+     "tmdb": "61889",
+     "typ": "serie",
+     "label": "2015",
+     "staffeln": [
+      1
+     ]
+    },
+    {
+     "tmdb": "99861",
+     "typ": "film",
+     "label": "2015"
+    },
+    {
+     "tmdb": "102899",
+     "typ": "film",
+     "label": "2015"
+    },
+    {
+     "tmdb": "38472",
+     "typ": "serie",
+     "label": "2015",
+     "staffeln": [
+      1
+     ]
+    },
+    {
+     "tmdb": "61889",
+     "typ": "serie",
+     "label": "2016",
+     "staffeln": [
+      2
+     ]
+    },
+    {
+     "tmdb": "271110",
+     "typ": "film",
+     "label": "2016"
+    },
+    {
+     "tmdb": "62126",
+     "typ": "serie",
+     "label": "2016",
+     "staffeln": [
+      1
+     ]
+    },
+    {
+     "tmdb": "284052",
+     "typ": "film",
+     "label": "2016"
+    },
+    {
+     "tmdb": "62127",
+     "typ": "serie",
+     "label": "2017",
+     "staffeln": [
+      1
+     ]
+    },
+    {
+     "tmdb": "283995",
+     "typ": "film",
+     "label": "2017"
+    },
+    {
+     "tmdb": "315635",
+     "typ": "film",
+     "label": "2017"
+    },
+    {
+     "tmdb": "62285",
+     "typ": "serie",
+     "label": "2017"
+    },
+    {
+     "tmdb": "284053",
+     "typ": "film",
+     "label": "2017"
+    },
+    {
+     "tmdb": "67178",
+     "typ": "serie",
+     "label": "2017",
+     "staffeln": [
+      1
+     ]
+    },
+    {
+     "tmdb": "284054",
+     "typ": "film",
+     "label": "2018"
+    },
+    {
+     "tmdb": "38472",
+     "typ": "serie",
+     "label": "2018",
+     "staffeln": [
+      2
+     ]
+    },
+    {
+     "tmdb": "299536",
+     "typ": "film",
+     "label": "2018"
+    },
+    {
+     "tmdb": "62126",
+     "typ": "serie",
+     "label": "2018",
+     "staffeln": [
+      2
+     ]
+    },
+    {
+     "tmdb": "363088",
+     "typ": "film",
+     "label": "2018"
+    },
+    {
+     "tmdb": "62127",
+     "typ": "serie",
+     "label": "2018",
+     "staffeln": [
+      2
+     ]
+    },
+    {
+     "tmdb": "61889",
+     "typ": "serie",
+     "label": "2018",
+     "staffeln": [
+      3
+     ]
+    },
+    {
+     "tmdb": "67178",
+     "typ": "serie",
+     "label": "2019",
+     "staffeln": [
+      2
+     ]
+    },
+    {
+     "tmdb": "299537",
+     "typ": "film",
+     "label": "2019"
+    },
+    {
+     "tmdb": "299534",
+     "typ": "film",
+     "label": "2019"
+    },
+    {
+     "tmdb": "38472",
+     "typ": "serie",
+     "label": "2019",
+     "staffeln": [
+      3
+     ]
+    },
+    {
+     "tmdb": "429617",
+     "typ": "film",
+     "label": "2019"
+    },
+    {
+     "tmdb": "85271",
+     "typ": "serie",
+     "label": "2021"
+    },
+    {
+     "tmdb": "88396",
+     "typ": "serie",
+     "label": "2021"
+    },
+    {
+     "tmdb": "84958",
+     "typ": "serie",
+     "label": "2021",
+     "staffeln": [
+      1
+     ]
+    },
+    {
+     "tmdb": "497698",
+     "typ": "film",
+     "label": "2021"
+    },
+    {
+     "tmdb": "91363",
+     "typ": "serie",
+     "label": "2021",
+     "staffeln": [
+      1
+     ]
+    },
+    {
+     "tmdb": "566525",
+     "typ": "film",
+     "label": "2021"
+    },
+    {
+     "tmdb": "524434",
+     "typ": "film",
+     "label": "2021"
+    },
+    {
+     "tmdb": "88329",
+     "typ": "serie",
+     "label": "2021"
+    },
+    {
+     "tmdb": "634649",
+     "typ": "film",
+     "label": "2021"
+    },
+    {
+     "tmdb": "92749",
+     "typ": "serie",
+     "label": "2022"
+    },
+    {
+     "tmdb": "453395",
+     "typ": "film",
+     "label": "2022"
+    },
+    {
+     "tmdb": "92782",
+     "typ": "serie",
+     "label": "2022"
+    },
+    {
+     "tmdb": "616037",
+     "typ": "film",
+     "label": "2022"
+    },
+    {
+     "tmdb": "232125",
+     "typ": "serie",
+     "label": "2022",
+     "staffeln": [
+      1
+     ]
+    },
+    {
+     "tmdb": "92783",
+     "typ": "serie",
+     "label": "2022"
+    },
+    {
+     "tmdb": "894205",
+     "typ": "film",
+     "label": "2022"
+    },
+    {
+     "tmdb": "505642",
+     "typ": "film",
+     "label": "2022"
+    },
+    {
+     "tmdb": "774752",
+     "typ": "film",
+     "label": "2022"
+    },
+    {
+     "tmdb": "640146",
+     "typ": "film",
+     "label": "2023"
+    },
+    {
+     "tmdb": "447365",
+     "typ": "film",
+     "label": "2023"
+    },
+    {
+     "tmdb": "114472",
+     "typ": "serie",
+     "label": "2023"
+    },
+    {
+     "tmdb": "232125",
+     "typ": "serie",
+     "label": "2023",
+     "staffeln": [
+      2
+     ]
+    },
+    {
+     "tmdb": "84958",
+     "typ": "serie",
+     "label": "2023",
+     "staffeln": [
+      2
+     ]
+    },
+    {
+     "tmdb": "609681",
+     "typ": "film",
+     "label": "2023"
+    },
+    {
+     "tmdb": "91363",
+     "typ": "serie",
+     "label": "2023",
+     "staffeln": [
+      2
+     ]
+    },
+    {
+     "tmdb": "122226",
+     "typ": "serie",
+     "label": "2024"
+    },
+    {
+     "tmdb": "533535",
+     "typ": "film",
+     "label": "2024"
+    },
+    {
+     "tmdb": "138501",
+     "typ": "serie",
+     "label": "2024"
+    },
+    {
+     "tmdb": "91363",
+     "typ": "serie",
+     "label": "2024",
+     "staffeln": [
+      3
+     ]
+    },
+    {
+     "tmdb": "822119",
+     "typ": "film",
+     "label": "2025"
+    },
+    {
+     "tmdb": "202555",
+     "typ": "serie",
+     "label": "2025",
+     "staffeln": [
+      1
+     ]
+    },
+    {
+     "tmdb": "986056",
+     "typ": "film",
+     "label": "2025"
+    },
+    {
+     "tmdb": "114471",
+     "typ": "serie",
+     "label": "2025"
+    },
+    {
+     "tmdb": "617126",
+     "typ": "film",
+     "label": "2025"
+    },
+    {
+     "tmdb": "241388",
+     "typ": "serie",
+     "label": "2025"
+    },
+    {
+     "tmdb": "138505",
+     "typ": "serie",
+     "label": "2025"
+    },
+    {
+     "tmdb": "198178",
+     "typ": "serie",
+     "label": "2026"
+    },
+    {
+     "tmdb": "202555",
+     "typ": "serie",
+     "label": "2026",
+     "staffeln": [
+      2
+     ]
+    },
+    {
+     "tmdb": "1439930",
+     "typ": "film",
+     "label": "2026"
+    },
+    {
+     "tmdb": "969681",
+     "typ": "film",
+     "label": "2026"
+    },
+    {
+     "tmdb": "213375",
+     "typ": "serie",
+     "label": "2026"
+    },
+    {
+     "tmdb": "1003596",
+     "typ": "film",
+     "label": "2026"
+    }
+   ],
    "abschnitte": [
     {
      "name": "Marvel Cinematic Universe"
