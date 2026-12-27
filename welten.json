@@ -8758,6 +8758,11 @@
      "tmdb": "483396",
      "typ": "film",
      "name": "Miss Fritters Rennsportschule"
+    },
+    {
+     "tmdb": "1889413",
+     "typ": "film",
+     "name": "Gummy Bear: Gummy em Natal e Bebê Falando - Teresina-PI (Gummibär: The Yummy Gummy Christmas and Talking Baby - Teresina-PI)"
     }
    ],
    "ausschluss": []
@@ -15151,6 +15156,24 @@
      ],
      "stimmen": 50,
      "abschnitt": "Animations-Klassiker und neue Disney-Animation"
+    },
+    {
+     "tmdb": "42453",
+     "typ": "film",
+     "name": "Insel am Ende der Welt",
+     "jahr": 1974,
+     "genres": [
+      12,
+      10751,
+      14
+     ],
+     "reihe": null,
+     "reihe_name": null,
+     "firmen": [
+      3166
+     ],
+     "stimmen": 100,
+     "abschnitt": "Abenteuer und Fantasy"
     }
    ],
    "ausschluss": [
@@ -15697,6 +15720,11 @@
      "tmdb": "1426936",
      "typ": "film",
      "name": "Nico Bravo"
+    },
+    {
+     "tmdb": "1889413",
+     "typ": "film",
+     "name": "Gummy Bear: Gummy em Natal e Bebê Falando - Teresina-PI (Gummibär: The Yummy Gummy Christmas and Talking Baby - Teresina-PI)"
     }
    ],
    "ausschluss": []
@@ -16005,6 +16033,11 @@
      "tmdb": "931633",
      "typ": "film",
      "name": "Come Home"
+    },
+    {
+     "tmdb": "1681263",
+     "typ": "film",
+     "name": "Donkey Kong"
     }
    ],
    "ausschluss": []
@@ -20922,6 +20955,26 @@
      ],
      "stimmen": 0,
      "abschnitt": "Texas Chainsaw Massacre"
+    },
+    {
+     "tmdb": "1297467",
+     "typ": "film",
+     "name": "Der Exorzist: Märtyrer",
+     "jahr": 2027,
+     "genres": [
+      27,
+      53
+     ],
+     "reihe": 12263,
+     "reihe_name": "Der Exorzist Filmreihe",
+     "firmen": [
+      230188,
+      10210,
+      33,
+      314016
+     ],
+     "stimmen": 0,
+     "abschnitt": "Der Exorzist"
     }
    ],
    "ausschluss": []
